@@ -1,0 +1,2 @@
+Welcome to the Numerical-Techniques wiki!
+This project analyzes several numerical techniques such as solving linear and nonlinear equations in MatLab. The main emphasis is on the error analysis and the runtime analysis of various algorithms involving. 
